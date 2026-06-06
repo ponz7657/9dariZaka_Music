@@ -1,0 +1,80 @@
+[
+  {
+    "id": "song001",
+    "title": "76:Meaningless_Dream",
+    "audiusUrl": "https://audius.co/9dariZaka/76meaningless_dream",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/76meaningless_dream?flavor=card",
+    "releaseDate": "2026-06-04",
+    "addedDate": "2026-06-05",
+    "description": "リハビリで軽く音楽を作ろう！をテーマに始めた、Meaninglessシリーズの１曲目です。",
+    "tags": ["ノリノリ", "ピアノ", "Instrumental"],
+    "albumId": "a3",
+    "youtubeUrl": "https://youtu.be/a9a0K0I5MgY",
+    "coverImage": "music page/images/1.jpg"
+  },
+  {
+    "id": "song002",
+    "title": "Falling",
+    "audiusUrl": "https://audius.co/9dariZaka/falling",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/falling?flavor=card",
+    "releaseDate": "2026-03-30",
+    "addedDate": "2026-06-05",
+    "description": "映像作品Libryraシリーズに提供した楽曲です。トレイラームービーに使用していただきました。",
+    "tags": ["不穏", "ノリノリ", "Instrumental"],
+    "albumId": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bVzWpaFIHe0",
+    "coverImage": "music page/images/2.jpg"
+  },
+  {
+    "id": "song003",
+    "title": "Polaris",
+    "audiusUrl": "https://audius.co/9dariZaka/polaris",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/polaris?flavor=card",
+    "releaseDate": "2026-04-18",
+    "addedDate": "2026-06-05",
+    "description": "映像作品Libryraシリーズに提供した楽曲です。作者本人の二次創作に使用していただきました。",
+    "tags": ["不穏", "綺麗", "Instrumental"],
+    "albumId": "",
+    "youtubeUrl": "",
+    "coverImage": "music page/images/3.jpg"
+  },
+  {
+    "id": "song004",
+    "title": "70：てれてれでれれー",
+    "audiusUrl": "https://audius.co/9dariZaka/70てれてれでれれー",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/70てれてれでれれー?flavor=card",
+    "releaseDate": "2025-10-29",
+    "addedDate": "2026-06-05",
+    "description": "思わずノリノリになってしまうような曲です。",
+    "tags": ["電子音", "ノリノリ", "Instrumental"],
+    "albumId": "a2",
+    "youtubeUrl": "https://youtu.be/qCBeTCDU-jc",
+    "coverImage": "music page/images/4.jpg"
+  },
+  {
+    "id": "song005",
+    "title": "62:NOT",
+    "audiusUrl": "https://audius.co/9dariZaka/62not",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/62not?flavor=card",
+    "releaseDate": "2025-04-14",
+    "addedDate": "2026-06-05",
+    "description": "最高傑作です。演奏はすべてスマホで作りました。",
+    "tags": ["ノリノリ", "Vocal song", "重音テト"],
+    "albumId": "a1",
+    "youtubeUrl": "https://youtu.be/YlYEBAVdVsk",
+    "coverImage": "music page/images/5.jpg"
+  },
+  {
+    "id": "song006",
+    "title": "77:ﾋﾞｺﾞﾋﾞｺﾞ",
+    "audiusUrl": "https://audius.co/9dariZaka/77ﾋﾞｺﾞﾋﾞｺﾞ",
+    "audiusEmbed": "https://audius.co/embed/track/9dariZaka/77ﾋﾞｺﾞﾋﾞｺﾞ?flavor=card",
+    "releaseDate": "2026-06-05",
+    "addedDate": "2026-06-05",
+    "description": "シンセがいい感じの中毒性が高い曲です。",
+    "tags": ["電子音", "ノリノリ", "Instrumental"],
+    "albumId": "a2",
+    "youtubeUrl": "https://youtu.be/RlzUM_sYKBc",
+    "coverImage": "music page/images/6.jpg"
+  }
+]

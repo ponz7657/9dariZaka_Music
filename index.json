@@ -1,0 +1,27 @@
+{
+  "heroTitle": "9dariZaka Music",
+  "heroText": "自作楽曲をまとめて聴ける、身内・友人向けの音楽サイトです。",
+  "heroImage": "music page/images/haikei.jpg",
+  "freeText-1": "サイトやっと完成したああああああああ……。って書いてから、4時間が経過していますが、いまだバグまみれです。たすけて。",
+    "freeText1": "今、このサイトを作り始めてから24時間2分経過したのですが、24時間ずっとコード書いてて、ver1がやっと、完成しそうです。",
+  "freeText2": "こちらはわたくしの自由帳……。新曲や制作中の音楽などについて、気軽にお知らせなどを置いていく場所です。",
+  "freeText3": "最近は「リハビリで軽く音楽を作ろう！」をテーマにした、「Meaninglessシリーズ」が始動しました。アルバム聴けますので、ぜひ！",
+"freeText4": "サイト公開日は6月6日！これすごろくだったらめっちゃ進めるし、なんならゾロ目ボーナスでもう一個サイコロ振れるので勝ちです。",
+  "freeImage1": "music page/images/1.jpg",
+  "freeImage2": "music page/images/5.jpg",
+  "freeImage3": "music page/images/6.jpg",
+  "links": [
+    {
+      "title": "【3ka-MinoRroom】へ移動",
+      "url": "https://345de6s7f5fe67e84ds6a79-3ka-minorroom.netlify.app/"
+    },
+    {
+      "title": "YouTube Playlist",
+      "url": "https://www.youtube.com/playlist?list=PLokH1ONDiRBExxmZP94NR4eK3qomOw2Pq"
+    },
+    {
+      "title": "arcade music",
+      "url": "https://www.youtube.com/playlist?list=PLokH1ONDiRBG4poX1heEeIu_nW9P4VyV7"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>曲一覧 | 9dariZaka Music</title>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="music page.css">
+</head>
+<body data-page="songs">
+  <!-- 【共通ロゴ】全ページ左上に固定表示。クリックでトップへ戻ります。 -->
+  <a class="site-logo" href="../index.html" aria-label="トップページへ戻る">
+    <span>9dariZaka</span>
+    <span>Music</span>
+  </a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="music page.html" aria-current="page">曲一覧</a>
+      <a href="../albums.html">アルバム</a>
+      <a href="../library.html#favorites">お気に入り</a>
+      <a href="../library.html#playlists">プレイリスト</a>
+      <a href="../history.html">再生履歴</a>
+      <a href="../terms.html">楽曲利用について</a>
+    </nav>
+  </header>
+
+  <main class="page app-page">
+    <section class="section section--compact">
+      <div class="section-heading">
+        <p class="eyebrow">Tracks</p>
+        <h1>曲一覧</h1>
+      </div>
+
+      <!-- 【検索エリア】入力欄は曲名・歌詞・タグで分けています。 -->
+      <div class="tool-panel">
+        <label>
+          曲名検索
+          <input id="songTitleSearch" type="search" placeholder="曲名を入力">
+        </label>
+        <label>
+          歌詞検索
+          <input id="lyricsSearch" type="search" placeholder="歌詞の一部を入力">
+        </label>
+        <label>
+          並び替え
+          <select id="songSort">
+            <option value="addedDate">追加日順</option>
+            <option value="releaseDate">公開日順</option>
+            <option value="title">名前順</option>
+          </select>
+        </label>
+        <div class="segmented" role="group" aria-label="タグ検索モード">
+          <button type="button" class="is-active" data-tag-mode="or">OR</button>
+          <button type="button" data-tag-mode="and">AND</button>
+        </div>
+      </div>
+
+      <div class="tag-panel">
+        <div class="tag-panel__head">
+          <strong>タグ一覧</strong>
+          <button class="text-button" type="button" id="clearTagsButton">選択解除</button>
+        </div>
+        <div class="tag-list" id="tagList"></div>
+      </div>
+
+      <div class="result-summary" id="songResultSummary"></div>
+      <div class="song-grid" id="songGrid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <div id="playerRoot"></div>
+  <div id="modalRoot"></div>
+
+  <script src="../site.js"></script>
+  <script src="music page.js"></script>
+</body>
+</html>

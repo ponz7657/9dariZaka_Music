@@ -1,0 +1,23 @@
+[
+  {
+    "id": "a1",
+    "name": "NOT",
+    "createdDate": "2025-04-14",
+    "updatedDate": "2026-06-05",
+    "coverImage": "music page/album/NOT.jpg"
+  },
+  {
+    "id": "a2",
+    "name": "ﾋﾞｺﾞﾋﾞｺﾞ",
+    "createdDate": "2025-10-29",
+    "updatedDate": "2026-06-05",
+    "coverImage": "music page/album/bigobigo.jpg"
+  },
+  {
+    "id": "a3",
+    "name": "Meaningless",
+    "createdDate": "2026-06-04",
+    "updatedDate": "2026-06-05",
+    "coverImage": "music page/album/Meaningless.jpg"
+  }
+]

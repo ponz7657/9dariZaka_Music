@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9dariZaka Music</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body data-page="home">
+  <!-- 【共通ロゴ】全ページ左上に固定表示。クリックでトップへ戻ります。 -->
+  <a class="site-logo" href="index.html" aria-label="トップページへ戻る">
+    <span>9dariZaka</span>
+    <span>Music</span>
+  </a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="music page/music page.html">曲一覧</a>
+      <a href="albums.html">アルバム</a>
+      <a href="library.html#favorites">お気に入り</a>
+      <a href="library.html#playlists">プレイリスト</a>
+      <a href="history.html">再生履歴</a>
+      <a href="terms.html">楽曲利用について</a>
+    </nav>
+    <div class="header-sidebar">
+      <p class="header-sidebar__text">Created by <span class="header-sidebar__creator">9dariZaka</span></p>
+    </div>
+  </header>
+
+  <main class="page home-page">
+    <!-- 【トップページ】ここから先は index.json の内容を読み込んで表示します。 -->
+    <section class="hero" id="heroArea">
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Personal music archive</p>
+        <h1 id="heroTitle">9dariZaka Music</h1>
+        <p id="heroText">読み込み中です。</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="music page/music page.html">曲を聴く</a>
+          <a class="button button--ghost" href="albums.html">アルバムを見る</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">New tracks</p>
+        <h2>最新追加曲</h2>
+      </div>
+      <div class="rail-tools">
+        <button class="icon-button" type="button" data-scroll-target="latestSongs" data-scroll-direction="-1" aria-label="左へ移動">◀</button>
+        <button class="icon-button" type="button" data-scroll-target="latestSongs" data-scroll-direction="1" aria-label="右へ移動">▶</button>
+      </div>
+      <div class="horizontal-rail" id="latestSongs" aria-live="polite"></div>
+      <div class="section-actions">
+        <a class="button button--secondary button--large-view-all" href="music page/music page.html">楽曲一覧へ移動</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Free notes</p>
+        <h2>くだりざかの自由帳</h2>
+      </div>
+      <div class="note-grid" id="freeTexts"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h2>アルバムジャケット</h2>
+      </div>
+      <div class="gallery-grid" id="freeImages"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Links</p>
+        <h2>リンク</h2>
+      </div>
+      <div class="link-grid" id="homeLinks"></div>
+    </section>
+  </main>
+
+  <div id="playerRoot"></div>
+  <div id="modalRoot"></div>
+
+  <script src="site.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
